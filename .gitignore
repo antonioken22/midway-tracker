@@ -1,0 +1,8 @@
+/target/
+/souvenirs.json
+/history.json
+/window_config.json
+/assets/icons/
+/assets/colored_icons/
+*.mp4
+*.log
